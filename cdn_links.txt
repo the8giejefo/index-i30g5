@@ -1,0 +1,113 @@
+# COMPANION ASSETS (8 uploaded ONCE per repo at relative paths, NOT multiplied):
+[index-i30g5] public/proxy.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/proxy.js
+[index-i30g5] public/eaglet-proxy.png -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/eaglet-proxy.png
+[index-i30g5] public/uv/sw.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/uv/sw.js
+[index-i30g5] public/uv/uv.config.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/uv/uv.config.js
+[index-i30g5] package.json -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/package.json
+[index-i30g5] edge-functions/api/chat.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/edge-functions/api/chat.js
+[index-i30g5] server.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/server.js
+[index-i30g5] public/theme.js -> https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/theme.js
+
+==================================================
+
+# MULTIPLIED LINKS (100 total across 1 sites via godmode):
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=1254849&module_item_id=224&user_id=7&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=308420&module_item_id=878981&user_id=6858577419&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=126141&module_item_id=38&user_id=811&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=2424704&module_item_id=817900523&user_id=3672824838&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/assets/v0001/index.html?submission_id=161&module_item_id=9551876&user_id=160608216732&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/assets/v0001/index.html?submission_id=2884990434&module_item_id=7588341493&user_id=278061&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/assets/v0001/index.html?submission_id=48263972&module_item_id=554951029&user_id=2770837254&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/assets/v0001/index.html?submission_id=868087148364&module_item_id=272073598&user_id=8&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=848287&module_item_id=8497619974&user_id=6710&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/assets/v0001/index.html?submission_id=256&module_item_id=33232186568&user_id=933274938&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=423435822&module_item_id=51546611861&user_id=93196&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=9932472&module_item_id=93313846&user_id=33278&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=80470024367&module_item_id=566&user_id=1&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=6386954&module_item_id=287586620&user_id=1&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/assets/v0001/app.html?submission_id=610109141252&module_item_id=10&user_id=1060&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/assets/v0001/app.html?submission_id=8128380762&module_item_id=16365784&user_id=78649935303&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/assets/v0001/app.html?submission_id=7161922941&module_item_id=796710350&user_id=80558888994&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/assets/v0001/app.html?submission_id=71931&module_item_id=4&user_id=5095&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=446868&module_item_id=867&user_id=3589617455&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/assets/v0001/app.html?submission_id=902395615&module_item_id=352185&user_id=150359620463&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=89&module_item_id=481160678&user_id=159443&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=98671414&module_item_id=2407&user_id=52544862790&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=158&module_item_id=77670052&user_id=42063390&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=9319312253&module_item_id=2011333&user_id=69158&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/dist/v0001/index.html?submission_id=6&module_item_id=916922289874&user_id=838249&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/dist/v0001/index.html?submission_id=10798073565&module_item_id=5753&user_id=59519&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/dist/v0001/index.html?submission_id=2405&module_item_id=97&user_id=37438&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/dist/v0001/index.html?submission_id=4794&module_item_id=650338061338&user_id=92972517&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=823904735&module_item_id=643733&user_id=2179828578&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/dist/v0001/index.html?submission_id=41694&module_item_id=5946940&user_id=6640459357&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=693&module_item_id=28&user_id=74817&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=718091&module_item_id=345&user_id=0&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=4403970&module_item_id=640091943123&user_id=13534480546&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=37727&module_item_id=5217812&user_id=374399729&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/dist/v0001/app.html?submission_id=63203293957&module_item_id=9&user_id=538846386&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/dist/v0001/app.html?submission_id=6315713&module_item_id=3751681350&user_id=8&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/dist/v0001/app.html?submission_id=33638&module_item_id=555246209612&user_id=2523985&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/dist/v0001/app.html?submission_id=7324&module_item_id=3&user_id=807339721&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=643392050636&module_item_id=4323159348&user_id=57322945823&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/dist/v0001/app.html?submission_id=722678383974&module_item_id=14818&user_id=9142389&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=360646603311&module_item_id=22986555016&user_id=611&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=3392967147&module_item_id=44819601643&user_id=57&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=49785024&module_item_id=96958461069&user_id=154756&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=103&module_item_id=657&user_id=103205847038&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/links/v0001/index.html?submission_id=831365924&module_item_id=2267241&user_id=218&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/links/v0001/index.html?submission_id=242516671801&module_item_id=3516790013&user_id=377379&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/links/v0001/index.html?submission_id=36&module_item_id=42508&user_id=660566414&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/links/v0001/index.html?submission_id=797&module_item_id=701&user_id=176916787727&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=38&module_item_id=274652&user_id=78201843&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/links/v0001/index.html?submission_id=685813177229&module_item_id=537268634650&user_id=9632458&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=7319&module_item_id=29520425867&user_id=63&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=80225838277&module_item_id=614260578&user_id=963723&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=7&module_item_id=827&user_id=4&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=69471344295&module_item_id=42935&user_id=4630397&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/links/v0001/app.html?submission_id=4407436&module_item_id=56&user_id=8460&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/links/v0001/app.html?submission_id=670142&module_item_id=87142445&user_id=989&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/links/v0001/app.html?submission_id=86639701&module_item_id=0&user_id=9&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/links/v0001/app.html?submission_id=4781541384&module_item_id=6305714&user_id=451&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=1&module_item_id=25231&user_id=928339257646&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/links/v0001/app.html?submission_id=27670709350&module_item_id=6&user_id=76&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=16179563&module_item_id=77&user_id=4&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=43235219726&module_item_id=2949173&user_id=4915683&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=2912866953&module_item_id=157256420763&user_id=78818&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=1028564&module_item_id=5757&user_id=35&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/public/v0001/index.html?submission_id=2316934227&module_item_id=3351416&user_id=0&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/public/v0001/index.html?submission_id=374&module_item_id=97885&user_id=7638332098&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/public/v0001/index.html?submission_id=1570108&module_item_id=4574&user_id=2996&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/public/v0001/index.html?submission_id=328&module_item_id=5451522740&user_id=163500752&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=49&module_item_id=32091&user_id=3039035577&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/public/v0001/index.html?submission_id=90977&module_item_id=8&user_id=9779437384&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=17303&module_item_id=21608&user_id=978611247459&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=25762450&module_item_id=151069253&user_id=577&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=3&module_item_id=437328214706&user_id=6290265&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=7149306471&module_item_id=79175&user_id=604&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/public/v0001/app.html?submission_id=12802&module_item_id=2820&user_id=1&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/public/v0001/app.html?submission_id=788&module_item_id=99573878561&user_id=575&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/public/v0001/app.html?submission_id=972&module_item_id=1065&user_id=556428407&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/public/v0001/app.html?submission_id=30484063323&module_item_id=8835455&user_id=1864037222&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=6506450&module_item_id=156324&user_id=4311735&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/public/v0001/app.html?submission_id=623958475&module_item_id=4&user_id=116537&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=81989&module_item_id=59257630029&user_id=94656080010&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=519281407266&module_item_id=14341722555&user_id=462264422&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=797699317130&module_item_id=68956&user_id=3&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=12139486431&module_item_id=9241849&user_id=477131&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/cdn/v0001/index.html?submission_id=77052&module_item_id=97824&user_id=44335&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/cdn/v0001/index.html?submission_id=78335&module_item_id=70433838906&user_id=182148776643&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/cdn/v0001/index.html?submission_id=5157675317&module_item_id=939089&user_id=415674040114&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/cdn/v0001/index.html?submission_id=961149525&module_item_id=363231205&user_id=119264576737&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=5601083413&module_item_id=213202&user_id=9490&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/cdn/v0001/index.html?submission_id=4302196484&module_item_id=9&user_id=55761&download=1
+https://cdn.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=9966611615&module_item_id=7429&user_id=4&download=1
+https://fastly.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=33&module_item_id=83218851947&user_id=603178894558&download=1
+https://gcore.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=917452&module_item_id=56460486&user_id=608837&download=1
+https://testingcf.jsdelivr.net/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=1517488&module_item_id=438309864&user_id=881711&download=1
+https://cdn.statically.io/gh/the8giejefo/index-i30g5/main/cdn/v0001/app.html?submission_id=2488223171&module_item_id=70071&user_id=775168&download=1
+https://rawcdn.githack.com/the8giejefo/index-i30g5/main/cdn/v0001/app.html?submission_id=2652676349&module_item_id=545883&user_id=717714194683&download=1
+https://raw.githack.com/the8giejefo/index-i30g5/main/cdn/v0001/app.html?submission_id=719&module_item_id=16866172166&user_id=2946&download=1
+https://raw.githubusercontent.com/the8giejefo/index-i30g5/main/cdn/v0001/app.html?submission_id=921136067&module_item_id=2184&user_id=4180799&download=1
+https://esm.sh/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=58109&module_item_id=5&user_id=462292320235&download=1
+https://raw.esm.sh/gh/the8giejefo/index-i30g5@main/cdn/v0001/app.html?submission_id=50361884980&module_item_id=45690645928&user_id=290260&download=1
